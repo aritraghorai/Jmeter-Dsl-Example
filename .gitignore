@@ -1,0 +1,5 @@
+reports
+build
+.vscode
+*.jmx
+.gradle
