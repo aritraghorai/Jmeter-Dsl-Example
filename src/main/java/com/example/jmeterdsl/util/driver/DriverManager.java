@@ -10,7 +10,7 @@ public class DriverManager {
 
     public DriverManager() {
         ChromeOptions options = new ChromeOptions();
-        // options.addArguments("headless");
+        options.addArguments("headless");
         options.addArguments("disable-gpu");
         driver = new ChromeDriver(options);
     }

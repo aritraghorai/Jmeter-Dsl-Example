@@ -16,6 +16,8 @@ dependencies {
     implementation 'org.seleniumhq.selenium:selenium-java:4.38.0'
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testImplementation 'org.slf4j:slf4j-simple:2.0.9'
+    testImplementation 'us.abstracta.jmeter:jmeter-java-dsl-dashboard:2.1'
+
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver
 
     testImplementation "us.abstracta.jmeter:jmeter-java-dsl:2.1"

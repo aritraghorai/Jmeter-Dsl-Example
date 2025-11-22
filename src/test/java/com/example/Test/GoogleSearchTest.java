@@ -18,18 +18,16 @@ public class GoogleSearchTest {
         public void runScript(SamplerVars vars) throws Exception {
             driver.getDriver().get(vars.vars.get("url"));
             try {
+                vars.sampleResult.sampleStart();
                 driver.getDriver().findElement(By.cssSelector(".sdaf")).sendKeys("test");
             } catch (Exception e) {
                 vars.sampleResult.setSuccessful(false);
                 vars.sampleResult.setResponseCode("500");
-                // Provide a clear error message for debugging
                 vars.sampleResult.setResponseMessage("GoogleSearchTest failed: " + e.getMessage());
-                // Attach error message as response data (text) for HTML report
                 vars.sampleResult.setResponseData(e.getMessage().getBytes(StandardCharsets.UTF_8));
                 vars.sampleResult.setDataType(org.apache.jmeter.samplers.SampleResult.TEXT);
-                // Capture screenshot and attach to sample result (binary)
             } finally {
-                driver.closeDriver();
+                vars.sampleResult.sampleEnd();
             }
         }
 
